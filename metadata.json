@@ -1,0 +1,6 @@
+{
+  "name": "Healthy Smiles Dental Clinic",
+  "description": "A clean, modern, and professional dental clinic website with online appointment scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
